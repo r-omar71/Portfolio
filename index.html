@@ -1,220 +1,123 @@
 <!DOCTYPE html>
-<html lang ="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Reman Alamoudi</title>
-        
-        <!--CSS here-->
-        <link rel="stylesheet" href="css/cssweb.css">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reman Alamoudi, UX/UI Designer</title>
+<meta name="claude:search" content="A personal portfolio website for a UX/UI designer and software engineering student. Visitors see a playful animated sea of colorful pixels under a big typed greeting, browse three case studies, and open each one as a page of framed screen images hanging from a thread with short notes. Off-white pages, bright primary colors, large grotesk and italic serif type.">
+<meta name="description" content="Reman Alamoudi: UX/UI designer and software engineering student in Jeddah.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=23">
+</head>
+<body>
 
-        <!--Favicon-->
-        <link rel="icon" type="image/png" href="media/favicon.png">
+<header class="top" id="top">
+  <a class="brand" href="#" aria-label="Reman Alamoudi, home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Reman Alamoudi <em>— UX/UI Designer</em></span></a>
+  <span class="where" id="clock">Jeddah, Saudi Arabia</span>
+  <nav>
+    <a href="#" data-go="work">Work</a>
+    <a href="#" data-go="experience">Experience</a>
+    <a href="#" data-go="about">About</a>
+    <a href="#" data-go="contact">Contact</a>
+  </nav>
+</header>
 
+<!-- ============ HOME ============ -->
+<main id="home">
+  <section class="hero">
+    <div class="intro">
+      <span class="label">(Introduction)</span>
+      <p>Software Engineering student at the University of Jeddah, designing calm, useful interfaces and building them.</p>
+      <ul class="facts">
+        <li><i style="--c:var(--blue)"></i>First Honors · GPA 4.97 / 5.0</li>
+        <li><i style="--c:var(--red)"></i>1st place, SAUDIA IT Intern Innovation Challenge</li>
+        <li><i style="--c:var(--green)"></i>Open to UX/UI roles</li>
+      </ul>
+    </div>
+    <div class="wall" id="wall" aria-label="Reman's paintings hanging from a line. Drag or brush past them to make them swing; click one to see it larger.">
+      <svg id="wire" preserveAspectRatio="none" aria-hidden="true"><path id="wire-path" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+    </div>
+    <h1 class="hello"><span class="l1">Hi, I'm Reman,</span><span class="l2"><span id="typed">a UX/UI Designer</span><span class="caret"></span></span></h1>
+    <span class="scroll-hint">(Drag a painting) · (Scroll)</span>
+  </section>
 
-        <!--font family links-->
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <div class="sheet">
+    <section id="work" class="block">
+      <div class="row-head">
+        <span class="label">Selected work</span>
+        <div class="toggle" role="tablist">
+          <button class="on" data-view="index">Index</button> / <button data-view="images">Images</button>
+        </div>
+      </div>
+      <p class="lede">I design calm, useful interfaces and build them, from the <em>UX study</em> to working code.</p>
+      <ol class="index" id="index"></ol>
+      <div class="grid" id="grid" hidden></div>
+    </section>
 
-    </head>
+    <section id="experience" class="block">
+      <div class="row-head"><span class="label">Experience &amp; achievements</span></div>
+      <ul class="xp">
+        <li style="--c:var(--blue)"><span class="yr">2026</span><span class="what"><b>1st Place</b>, SAUDIA IT Intern Innovation Challenge<small>Built and presented SAUDIA GroundLink, a communication and operations platform for Ground Operations.</small></span></li>
+        <li style="--c:var(--red)"><span class="yr">2026</span><span class="what"><b>Software Engineering Co-op Trainee</b>, SAUDIA Airlines<small>Full stack on Badeel, from requirements analysis to testing.</small></span></li>
+        <li style="--c:var(--green)"><span class="yr">2026–27</span><span class="what"><b>Web Development Member</b>, Google Developer Group on Campus, University of Jeddah</span></li>
+        <li style="--c:var(--yellow)"><span class="yr">2022–27</span><span class="what"><b>B.Sc. Software Engineering</b>, University of Jeddah<small>First Honors Track · GPA 4.97 / 5.0</small></span></li>
+      </ul>
+    </section>
 
-    <body id="top">
+    <section id="about" class="block about">
+      <div class="row-head"><span class="label">About</span></div>
+      <p class="lede">I'm a Software Engineering student focused on UX/UI design. Being an engineer means I design screens knowing how they'll be built, and I enjoy taking a product from research to a working interface.</p>
+      <div class="cols">
+        <div style="--c:var(--blue)"><h3>UX/UI</h3><p class="chips"><span>User research</span><span>User flows</span><span>Task flows</span><span>Wireframing</span><span>Prototyping in Figma</span><span>Usability testing</span></p></div>
+        <div style="--c:var(--red)"><h3>Development</h3><p class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Flutter</span><span>Java</span><span>C++</span></p></div>
+        <div style="--c:var(--yellow)"><h3>Certificates</h3><ul><li>UX/UI Design: User Interface &amp; Experience<small>Hash Plus</small></li><li>You Direct | AI Executes<small>Google Developer Group on Campus, University of Jeddah · 2026</small></li></ul></div>
+        <div style="--c:var(--green)"><h3>Languages</h3><ul><li>Arabic<small>Native</small></li><li>English<small>Fluent</small></li></ul></div>
+      </div>
+    </section>
 
-        <!--Header and Nav Section-->
-        <header>
-            <nav class="navbar">
-                <p id="logo">RA</p>
-                <ul class="nav-links">
-                    <li><a href="#top">Home</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#education">Education</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                </ul>
-            </nav>
-        </header>
+    <section id="contact" class="block contact">
+      <div class="row-head"><span class="label">Contact</span></div>
+      <a class="mail" href="mailto:i.remanamoudi@gmail.com">i.remanamoudi@gmail.com</a>
+      <p class="links"><a href="https://github.com/r-omar71" style="--c:var(--ink)">GitHub ↗</a><a href="cv.pdf" id="cv" style="--c:var(--red)">Download CV ↓</a></p>
+    </section>
 
-        <!--Hero Section-->
-        <section class="Hero" >
-            <h1 >Hi, I'm Reman Alamoudi</h1>
-            <p id="about-me">Software Engineering student specializing in UX/UI and front-end development. I design clean, user-centered interfaces backed by solid engineering and thoughtful design decisions.</p>
-            
-            <div class="social-links">
-                <div class="line"></div>
-                <a href="https://github.com/r-omar71" target="_blank" rel="noopener noreferrer">
-                    <div class ="icon-background">
-                        <img src="media/github.svg" alt="Github Profile" class="icons">
-                    </div>
-                </a>
-                    
-                <a href="mailto:i.remanamoudi@gmail.com">
-                     <div class ="icon-background">
-                         <img src="media/email.svg" alt="Send me an email" class="icons">
-                    </div>
-                 </a>
+    <footer class="foot"><span>© 2026 Reman Alamoudi</span><span>Designed &amp; built in Jeddah</span></footer>
+  </div>
+</main>
 
-                <a href="media/Reman_Alamoudi_CV.pdf" download class="cv-button">
-                     <div class ="icon-background" id="cv-icon">
-                  <img src="media/download.svg" alt="" aria-hidden="true" class="">
-                  <span>CV</span>
-                     </div>
-                </a>
+<!-- ============ CASE STUDY ============ -->
+<main id="case" hidden>
+  <div class="case">
+    <aside class="all">
+      <div class="all-head"><span>All work</span><span id="count"></span></div>
+      <ol id="all"></ol>
+    </aside>
 
-            </div>
-        </section>
+    <div class="stack" id="stack"></div>
 
-        <!--Project Section-->
-        <section class="projects">
-            <h2 id="projects">Projects</h2>
-            <article class="grid">
-                <a href="https://github.com/r-omar71/Atelier" target="_blank" rel="noopener noreferrer">
-                <div class="card">
-                    <img src="media/Atelier.png" alt="Atelier UI Interfaces" class="project-img">
-                    <div class="card-text">
-                        <div class="card-heading">
-                            <div class="card-title">
-                                <h3>Atelier</h3>
-                                <img src="media/github.svg" alt="Github icon">
-                            </div>
-                            <div class="card-tags">
-                                <p class="tag">Web Dev</p>
-                                <p class="tag">Full Stack</p>
-                            </div>
-                        </div>
-                            <div class="card-description">
-                                <p>A full-stack web application for showcasing and managing creative work with a clean, responsive user experience.</p>
-                            </div>
-                    </div>
-                </div>
-                </a>
+    <div class="info">
+      <div class="meta-wrap">
+        <p class="num" id="num"></p>
+        <dl class="meta" id="meta"></dl>
+      </div>
+      <div class="story-wrap"><div class="dots" id="dots"></div><div class="story" id="story"></div></div>
+    </div>
+  </div>
 
-                <a href="https://github.com/r-omar71/Sanad" target="_blank" rel="noopener noreferrer">
-                <div class="card">
-                    <img src="media/Sanad.png" alt="Sanad UI Interfaces" class="project-img">
-                    <div class="card-text">
-                        <div class="card-heading">
-                            <div class="card-title">
-                                <h3>Sanad</h3>
-                                <img src="media/github.svg" alt="Github icon">
-                            </div>
-                            <div class="card-tags">
-                                <p class="tag">Web Dev</p>
-                                <p class="tag">Full Stack</p>
-                            </div>
-                        </div>
-                            <div class="card-description">
-                                <p>A volunteer coordination platform that connects people with local charities and simplifies community giving.</p>
-                            </div>
-                    </div>
-                </div>
-                </a>
+  <section class="board" id="board" hidden></section>
 
-                <a href="https://github.com/r-omar71/SeedSync" target="_blank" rel="noopener noreferrer">
-                 <div class="card">
-                    <img src="media/SeedSync.png" alt="SeedSync UI Interfaces" class="project-img">
-                    <div class="card-text">
-                        <div class="card-heading">
-                            <div class="card-title">
-                                <h3>SeedSync</h3>
-                                <img src="media/github.svg" alt="Github icon" >
-                            </div>
-                            <div class="card-tags">
-                                <p class="tag">Desgin</p>
-                                <p class="tag">UX/UI</p>
-                            </div>
-                        </div>
-                            <div class="card-description">
-                                <p>A smart plant-care app that helps users track watering schedules, monitor growth, and keep plants healthy.</p>
-                            </div>
-                    </div>
-                </div>
-                </a>
+  <div class="case-end">
+    <a class="next" id="next" href="#"><span class="dot"></span><small>Next project</small><b id="next-name"></b></a>
+    <h2 class="giant" id="giant"></h2>
+  </div>
+</main>
 
-            </article>
-        </section>
+<div class="peek" id="peek"><img alt=""></div>
+<div class="lightbox" id="lightbox" hidden><div class="lb-scroll"><img alt=""></div><p class="lb-hint">Click the image to zoom in · Esc to close</p><button aria-label="Close">Close ✕</button></div>
+<canvas id="trail" aria-hidden="true"></canvas>
 
-        <!--Education Section-->
-        <section class="education" id="education">
-            <div class="education-container">
-                <div class="education-title"><h2 >Education</h2></div>
-                <div class="education-card">
-                    <h3 class="education-heading">Bachelor's Degree in Software Engineering</h3>
-                    <p class="education-details"><strong>University of Jeddah</strong>  2022 - 2027</p>
-                    <h3 class="education-heading">Certificates & Professional Development</h3>
-                    <p class="education-details">UX/UI Design: User Interface & Experience — Hash Plus (04/2025 - Present)</p>
-                    <p class="education-details">Getting Started with Git and GitHub — Coursera (12/2024 - Present)</p>
-                    <p class="education-details">Project Management Using Agile — Monshaat (12/2025 - Present)</p>
-                </div>
-            </div>    
-        </section>
-
-        <!--Skills Section-->
-        <section class="skills" id="skills">
-            <div class="skills-title">
-                <h2>Skills</h2>
-                <div class="dot"></div>
-            </div>
-            <article class="skills-grid">
-                <div class="skills-card">
-                    <h3>Fontend</h3>
-                    <div class="skills-details">
-                        <p>HTML5, CSS3, JavaScript</p>
-                        <p>Responisve Design</p>
-                    </div>
-                </div>
-                <div class="skills-card">
-                    <h3>Tools & Design</h3>
-                    <div class="skills-details">
-                        <p>Git, GitHub</p>
-                        <p>Figma (Wireframing, Prototyping)</p>
-                    </div>
-                </div>
-                <div class="skills-card">
-                    <h3>Programming</h3>
-                    <div class="skills-details">
-                        <p>Java</p>
-                        <p>C++</p>
-                    </div>
-                </div>
-                <div class="skills-card">
-                    <h3>Engineering & Process</h3>
-                    <div class="skills-details">
-                        <p>Requirements Engineering (SRS)</p>
-                        <p>Software Modeling (UML)</p>
-                        <p>Software Development Lifecycle (SDLC)</p>
-                    </div>
-                </div>
-            </article>
-        </section>
-
-        <!--Footer-->
-        <footer>
-            <div class="footer-top">
-                <p>Bridging the gap between complex engineering logic and intuitive user experience.</p>
-                <div class="footer-icons">
-                    <a href="https://github.com/r-omar71" target="_blank" rel="noopener noreferrer">
-                        <img src="media/github.svg" alt="Github Profile" class="footer-icon">
-                </a>
-                    
-                <a href="mailto:i.remanamoudi@gmail.com">
-                         <img src="media/email.svg" alt="Send me an email" class="footer-icon">
-                 </a>
-
-                <a href="media/Reman_Alamoudi_CV.pdf" download class="footer-cv-button"> 
-                  <img src="media/download.svg" alt="" aria-hidden="true" class="footer-icon">
-                  <span>CV</span>
-                </a>
-                </div>
-                <a href="#top">
-                <div class="back-to-top">
-                    <span>Back to Top</span>
-                    <img src="media/top.svg" alt="">
-                </div>
-                </a>
-            </div>
-            <div class="footer-bottom">
-                <p>© 2026 Reman Alamoudi • Designed & Coded by Reman Alamoudi</p>
-            </div>
-        </footer>
-    </body>
+<script src="app.js?v=23"></script>
+</body>
 </html>
